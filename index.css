@@ -199,6 +199,7 @@ margin-top: 10px;
     padding: var(--gen-padding);
     box-shadow: 0 0 7px white;
     animation: myWork 10s ease-in-out infinite;
+    border-radius: 10px;
 }
 @keyframes myWork {
     0%{

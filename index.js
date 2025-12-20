@@ -38,7 +38,6 @@ let shadowValue='';
 for(let i=0; i<20; i++){
    const x=Math.floor(Math.random() * window.innerWidth)
    const y=Math.floor(Math.random() * window.innerHeight)
-   console.log(x)
    shadowValue+=`${x}px ${y}px ${color},`
 }
 
